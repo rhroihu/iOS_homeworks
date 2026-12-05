@@ -49,12 +49,12 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     private func makeProfileViewController() -> UIViewController {
-        let profileViewController = ProfileViewController()
-        profileViewController.tabBarItem = UITabBarItem(
+        let logInViewController = LogInViewController()
+        logInViewController.tabBarItem = UITabBarItem(
             title: "Profile",
             image: UIImage(systemName: "person"),
             selectedImage: UIImage(systemName: "person.fill")
         )
-        return UINavigationController(rootViewController: profileViewController)
+        return UINavigationController(rootViewController: logInViewController)
     }
 }

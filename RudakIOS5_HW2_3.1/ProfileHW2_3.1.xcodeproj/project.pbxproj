@@ -9,31 +9,33 @@
 /* Begin PBXBuildFile section */
 		39935C3430A381970082C043 /* ProfileHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39935C3330A381970082C043 /* ProfileHeaderView.swift */; };
 		39935C3630A381C20082C043 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39935C3530A381C20082C043 /* ProfileViewController.swift */; };
+		39935C3830A381C20082C043 /* LogInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39935C3730A381C20082C043 /* LogInViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		39935C1A30A381760082C043 /* ProfileHW2_1 test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ProfileHW2_1 test.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		39935C1A30A381760082C043 /* ProfileHW2_3.1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProfileHW2_3.1.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		39935C3330A381970082C043 /* ProfileHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileHeaderView.swift; sourceTree = "<group>"; };
 		39935C3530A381C20082C043 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		39935C3730A381C20082C043 /* LogInViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogInViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		39935C2C30A381780082C043 /* Exceptions for "ProfileHW2_1 test" folder in "ProfileHW2_1 test" target */ = {
+		39935C2C30A381780082C043 /* Exceptions for "ProfileHW2_3.1" folder in "ProfileHW2_3.1" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 39935C1930A381760082C043 /* ProfileHW2_1 test */;
+			target = 39935C1930A381760082C043 /* ProfileHW2_3.1 */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		39935C1C30A381760082C043 /* ProfileHW2_1 test */ = {
+		39935C1C30A381760082C043 /* ProfileHW2_3.1 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				39935C2C30A381780082C043 /* Exceptions for "ProfileHW2_1 test" folder in "ProfileHW2_1 test" target */,
+				39935C2C30A381780082C043 /* Exceptions for "ProfileHW2_3.1" folder in "ProfileHW2_3.1" target */,
 			);
-			path = "ProfileHW2_1 test";
+			path = ProfileHW2_3.1;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -53,7 +55,7 @@
 			isa = PBXGroup;
 			children = (
 				39935C3230A3817D0082C043 /* Profile */,
-				39935C1C30A381760082C043 /* ProfileHW2_1 test */,
+				39935C1C30A381760082C043 /* ProfileHW2_3.1 */,
 				39935C1B30A381760082C043 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +63,7 @@
 		39935C1B30A381760082C043 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				39935C1A30A381760082C043 /* ProfileHW2_1 test.app */,
+				39935C1A30A381760082C043 /* ProfileHW2_3.1.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -71,6 +73,7 @@
 			children = (
 				39935C3330A381970082C043 /* ProfileHeaderView.swift */,
 				39935C3530A381C20082C043 /* ProfileViewController.swift */,
+				39935C3730A381C20082C043 /* LogInViewController.swift */,
 			);
 			path = Profile;
 			sourceTree = "<group>";
@@ -78,9 +81,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		39935C1930A381760082C043 /* ProfileHW2_1 test */ = {
+		39935C1930A381760082C043 /* ProfileHW2_3.1 */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 39935C2D30A381780082C043 /* Build configuration list for PBXNativeTarget "ProfileHW2_1 test" */;
+			buildConfigurationList = 39935C2D30A381780082C043 /* Build configuration list for PBXNativeTarget "ProfileHW2_3.1" */;
 			buildPhases = (
 				39935C1630A381760082C043 /* Sources */,
 				39935C1730A381760082C043 /* Frameworks */,
@@ -91,13 +94,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				39935C1C30A381760082C043 /* ProfileHW2_1 test */,
+				39935C1C30A381760082C043 /* ProfileHW2_3.1 */,
 			);
-			name = "ProfileHW2_1 test";
+			name = ProfileHW2_3.1;
 			packageProductDependencies = (
 			);
 			productName = "ProfileHW2_1 test";
-			productReference = 39935C1A30A381760082C043 /* ProfileHW2_1 test.app */;
+			productReference = 39935C1A30A381760082C043 /* ProfileHW2_3.1.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -115,7 +118,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 39935C1530A381760082C043 /* Build configuration list for PBXProject "ProfileHW2_1 test" */;
+			buildConfigurationList = 39935C1530A381760082C043 /* Build configuration list for PBXProject "ProfileHW2_3.1" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -129,7 +132,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				39935C1930A381760082C043 /* ProfileHW2_1 test */,
+				39935C1930A381760082C043 /* ProfileHW2_3.1 */,
 			);
 		};
 /* End PBXProject section */
@@ -151,6 +154,7 @@
 			files = (
 				39935C3630A381C20082C043 /* ProfileViewController.swift in Sources */,
 				39935C3430A381970082C043 /* ProfileHeaderView.swift in Sources */,
+				39935C3830A381C20082C043 /* LogInViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -165,7 +169,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "ProfileHW2_1 test/Info.plist";
+				INFOPLIST_FILE = ProfileHW2_3.1/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -195,7 +199,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "ProfileHW2_1 test/Info.plist";
+				INFOPLIST_FILE = ProfileHW2_3.1/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -339,7 +343,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		39935C1530A381760082C043 /* Build configuration list for PBXProject "ProfileHW2_1 test" */ = {
+		39935C1530A381760082C043 /* Build configuration list for PBXProject "ProfileHW2_3.1" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				39935C3030A381780082C043 /* Debug */,
@@ -348,7 +352,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		39935C2D30A381780082C043 /* Build configuration list for PBXNativeTarget "ProfileHW2_1 test" */ = {
+		39935C2D30A381780082C043 /* Build configuration list for PBXNativeTarget "ProfileHW2_3.1" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				39935C2E30A381780082C043 /* Debug */,
