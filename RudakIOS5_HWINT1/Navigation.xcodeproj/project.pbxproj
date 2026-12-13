@@ -9,6 +9,9 @@
 /* Begin PBXBuildFile section */
 		392EC73C30C54EF400DC7D30 /* StorageService.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 392EC73430C54EF400DC7D30 /* StorageService.framework */; };
 		392EC73D30C54EF400DC7D30 /* StorageService.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 392EC73430C54EF400DC7D30 /* StorageService.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		39B3465B30CEC96B003D00FF /* iOSIntPackage in Frameworks */ = {isa = PBXBuildFile; productRef = 39B3465A30CEC96B003D00FF /* iOSIntPackage */; };
+		7B80DC496F1112E7B1C0AFBF /* Pods_StorageService.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77581B77963168DAD84D0B50 /* Pods_StorageService.framework */; };
+		8397FFA5DEAFF10F45B05438 /* Pods_Navigation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9A0D2760540C4028BC89700 /* Pods_Navigation.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -38,6 +41,12 @@
 /* Begin PBXFileReference section */
 		392EC73430C54EF400DC7D30 /* StorageService.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = StorageService.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		39A54EEA309CF42B00BFAE21 /* Navigation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Navigation.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D5B1DC55F732115FE2D7D67 /* Pods-Navigation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Navigation.release.xcconfig"; path = "Target Support Files/Pods-Navigation/Pods-Navigation.release.xcconfig"; sourceTree = "<group>"; };
+		77581B77963168DAD84D0B50 /* Pods_StorageService.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_StorageService.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B69ABBED0637848119B90CF3 /* Pods-StorageService.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StorageService.debug.xcconfig"; path = "Target Support Files/Pods-StorageService/Pods-StorageService.debug.xcconfig"; sourceTree = "<group>"; };
+		B983C0EA6B8DCD72536BF82F /* Pods-Navigation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Navigation.debug.xcconfig"; path = "Target Support Files/Pods-Navigation/Pods-Navigation.debug.xcconfig"; sourceTree = "<group>"; };
+		BE40D256D361766EAF362428 /* Pods-StorageService.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StorageService.release.xcconfig"; path = "Target Support Files/Pods-StorageService/Pods-StorageService.release.xcconfig"; sourceTree = "<group>"; };
+		C9A0D2760540C4028BC89700 /* Pods_Navigation.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Navigation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -81,6 +90,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7B80DC496F1112E7B1C0AFBF /* Pods_StorageService.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,13 +98,24 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				39B3465B30CEC96B003D00FF /* iOSIntPackage in Frameworks */,
 				392EC73C30C54EF400DC7D30 /* StorageService.framework in Frameworks */,
+				8397FFA5DEAFF10F45B05438 /* Pods_Navigation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		329878553DCF1DC823D53E6A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C9A0D2760540C4028BC89700 /* Pods_Navigation.framework */,
+				77581B77963168DAD84D0B50 /* Pods_StorageService.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		39A54EE1309CF42B00BFAE21 = {
 			isa = PBXGroup;
 			children = (
@@ -103,6 +124,8 @@
 				39A54EEC309CF42B00BFAE21 /* Navigation */,
 				392EC73530C54EF400DC7D30 /* StorageService */,
 				39A54EEB309CF42B00BFAE21 /* Products */,
+				5253689EAED55A3E7F75599D /* Pods */,
+				329878553DCF1DC823D53E6A /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -113,6 +136,17 @@
 				392EC73430C54EF400DC7D30 /* StorageService.framework */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5253689EAED55A3E7F75599D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B983C0EA6B8DCD72536BF82F /* Pods-Navigation.debug.xcconfig */,
+				6D5B1DC55F732115FE2D7D67 /* Pods-Navigation.release.xcconfig */,
+				B69ABBED0637848119B90CF3 /* Pods-StorageService.debug.xcconfig */,
+				BE40D256D361766EAF362428 /* Pods-StorageService.release.xcconfig */,
+			);
+			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -132,6 +166,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 392EC74130C54EF400DC7D30 /* Build configuration list for PBXNativeTarget "StorageService" */;
 			buildPhases = (
+				37F3CCFC8BB308E104B3D080 /* [CP] Check Pods Manifest.lock */,
 				392EC72F30C54EF400DC7D30 /* Headers */,
 				392EC73030C54EF400DC7D30 /* Sources */,
 				392EC73130C54EF400DC7D30 /* Frameworks */,
@@ -145,8 +180,6 @@
 				392EC73530C54EF400DC7D30 /* StorageService */,
 			);
 			name = StorageService;
-			packageProductDependencies = (
-			);
 			productName = StorageService;
 			productReference = 392EC73430C54EF400DC7D30 /* StorageService.framework */;
 			productType = "com.apple.product-type.framework";
@@ -155,10 +188,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 39A54EFD309CF42C00BFAE21 /* Build configuration list for PBXNativeTarget "Navigation" */;
 			buildPhases = (
+				8F02223A64F8C0CDE634B2E4 /* [CP] Check Pods Manifest.lock */,
 				39A54EE6309CF42B00BFAE21 /* Sources */,
 				39A54EE7309CF42B00BFAE21 /* Frameworks */,
 				39A54EE8309CF42B00BFAE21 /* Resources */,
 				392EC73E30C54EF400DC7D30 /* Embed Frameworks */,
+				12595BEC74817F852F5E2835 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -172,6 +207,7 @@
 			);
 			name = Navigation;
 			packageProductDependencies = (
+				39B3465A30CEC96B003D00FF /* iOSIntPackage */,
 			);
 			productName = Navigation;
 			productReference = 39A54EEA309CF42B00BFAE21 /* Navigation.app */;
@@ -204,6 +240,9 @@
 			);
 			mainGroup = 39A54EE1309CF42B00BFAE21;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				39B3465930CEC95B003D00FF /* XCRemoteSwiftPackageReference "iOSIntPackage" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 39A54EEB309CF42B00BFAE21 /* Products */;
 			projectDirPath = "";
@@ -231,6 +270,74 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		12595BEC74817F852F5E2835 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Navigation/Pods-Navigation-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Navigation/Pods-Navigation-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Navigation/Pods-Navigation-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		37F3CCFC8BB308E104B3D080 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-StorageService-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8F02223A64F8C0CDE634B2E4 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Navigation-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		392EC73030C54EF400DC7D30 /* Sources */ = {
@@ -260,6 +367,7 @@
 /* Begin XCBuildConfiguration section */
 		392EC73F30C54EF400DC7D30 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B69ABBED0637848119B90CF3 /* Pods-StorageService.debug.xcconfig */;
 			buildSettings = {
 				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -271,7 +379,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -298,6 +406,7 @@
 		};
 		392EC74030C54EF400DC7D30 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = BE40D256D361766EAF362428 /* Pods-StorageService.release.xcconfig */;
 			buildSettings = {
 				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -309,7 +418,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -336,6 +445,7 @@
 		};
 		39A54EFE309CF42C00BFAE21 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B983C0EA6B8DCD72536BF82F /* Pods-Navigation.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -348,7 +458,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -372,6 +482,7 @@
 		};
 		39A54EFF309CF42C00BFAE21 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6D5B1DC55F732115FE2D7D67 /* Pods-Navigation.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -384,7 +495,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -443,7 +554,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -506,7 +617,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -556,6 +667,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		39B3465930CEC95B003D00FF /* XCRemoteSwiftPackageReference "iOSIntPackage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/TrueMax/iOSIntPackage";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		39B3465A30CEC96B003D00FF /* iOSIntPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 39B3465930CEC95B003D00FF /* XCRemoteSwiftPackageReference "iOSIntPackage" */;
+			productName = iOSIntPackage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 39A54EE2309CF42B00BFAE21 /* Project object */;
 }
