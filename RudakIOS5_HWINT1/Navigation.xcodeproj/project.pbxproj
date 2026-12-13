@@ -62,6 +62,8 @@
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		392EC73530C54EF400DC7D30 /* StorageService */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = StorageService;
 			sourceTree = "<group>";
 		};
@@ -75,11 +77,15 @@
 		};
 		39A54F06309D00D400BFAE21 /* Controllers */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = Controllers;
 			sourceTree = "<group>";
 		};
 		39A54F09309D056A00BFAE21 /* Data */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = Data;
 			sourceTree = "<group>";
 		};
@@ -280,13 +286,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Navigation/Pods-Navigation-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Navigation/Pods-Navigation-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
