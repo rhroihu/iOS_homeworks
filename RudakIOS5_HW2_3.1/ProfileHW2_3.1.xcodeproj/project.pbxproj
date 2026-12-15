@@ -6,17 +6,8 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		39935C3430A381970082C043 /* ProfileHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39935C3330A381970082C043 /* ProfileHeaderView.swift */; };
-		39935C3630A381C20082C043 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39935C3530A381C20082C043 /* ProfileViewController.swift */; };
-		39935C3830A381C20082C043 /* LogInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39935C3730A381C20082C043 /* LogInViewController.swift */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
 		39935C1A30A381760082C043 /* ProfileHW2_3.1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProfileHW2_3.1.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		39935C3330A381970082C043 /* ProfileHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileHeaderView.swift; sourceTree = "<group>"; };
-		39935C3530A381C20082C043 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
-		39935C3730A381C20082C043 /* LogInViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogInViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -54,7 +45,6 @@
 		39935C1130A381760082C043 = {
 			isa = PBXGroup;
 			children = (
-				39935C3230A3817D0082C043 /* Profile */,
 				39935C1C30A381760082C043 /* ProfileHW2_3.1 */,
 				39935C1B30A381760082C043 /* Products */,
 			);
@@ -66,16 +56,6 @@
 				39935C1A30A381760082C043 /* ProfileHW2_3.1.app */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		39935C3230A3817D0082C043 /* Profile */ = {
-			isa = PBXGroup;
-			children = (
-				39935C3330A381970082C043 /* ProfileHeaderView.swift */,
-				39935C3530A381C20082C043 /* ProfileViewController.swift */,
-				39935C3730A381C20082C043 /* LogInViewController.swift */,
-			);
-			path = Profile;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -152,9 +132,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				39935C3630A381C20082C043 /* ProfileViewController.swift in Sources */,
-				39935C3430A381970082C043 /* ProfileHeaderView.swift in Sources */,
-				39935C3830A381C20082C043 /* LogInViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

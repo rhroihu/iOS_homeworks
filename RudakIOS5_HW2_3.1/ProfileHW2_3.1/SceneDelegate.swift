@@ -40,12 +40,13 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     private func makeFeedViewController() -> UIViewController {
         let feedViewController = FeedViewController()
-        feedViewController.tabBarItem = UITabBarItem(
+        let feedNavigationController = UINavigationController(rootViewController: feedViewController)
+        feedNavigationController.tabBarItem = UITabBarItem(
             title: "Feed",
             image: UIImage(systemName: "house"),
             selectedImage: UIImage(systemName: "house.fill")
         )
-        return feedViewController
+        return feedNavigationController
     }
 
     private func makeProfileViewController() -> UIViewController {
